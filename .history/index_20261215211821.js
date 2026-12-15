@@ -1,0 +1,15 @@
+const menuBar = document.getElementById('menu-bar');
+const navLinks = document.getElementById('nav-links');
+
+ menuBar.addEventListener('click', ()=>{
+ navLinks.classList.toggle('hidden');
+ });
+
+ const registrationForm =document.getElementById('reg-form');
+
+ registrationForm.addEvent
+ const name =document.getElementById('name');
+ const email =document.getElementById('email');
+ const password =document.getElementById('password');
+ const confirmPassword =document.getElementById('confirm-password');
+ 

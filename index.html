@@ -101,7 +101,7 @@
       <!--Contact form section-->
 
       <section class="bg-[#0B2A5B] text-blue-700 flex flex-col p-4 items-center justify-center   m-4 rounded-sm">
-        <form class="bg-white text-gray-600 p-6 flex flex-col items-center justify-center m-2 gap-4 md:w-5/6 rounded-sm shadow-xl shadow-blue-300/50">
+        <form id="reg-Form" class="bg-white text-gray-600 p-6 flex flex-col items-center justify-center m-2 gap-4 md:w-5/6 rounded-sm shadow-xl shadow-blue-300/50">
           
           <label class="font-bold text-black font-sans" for="name">Name:</label>
           <input class="border border-gray-600 rounded-sm p-2" type="text" id="name" name="name" placeholder="Enter Name"required>
@@ -110,12 +110,12 @@
           <input class="border border-gray-600 rounded-sm p-2" type="email" id="email" name="email" placeholder="Enter Email" required>
           
           <label class="font-bold text-black font-sans" for="password">Password:</label>
-          <input class="border border-gray-600 rounded-sm p-2" type="email" id="password" name="password" placeholder=" Enter password" required>
+          <input class="border border-gray-600 rounded-sm p-2" type="password" id="password" name="password" placeholder=" Enter password" required>
 
           <label class="font-bold text-black font-sans" for="email">Confirm Password:</label>
           <input class="border border-gray-600 rounded-sm p-2" type="password" id="confirm-password" name="confirm password" placeholder="confirm password" required>
-          <button type="submit" class="bg-blue-700 hover:bg-[#0B2A5B] text-white font-bold py-2 px-4 rounded-sm">Send Message</button>
-
+          <button type="submit" id="form-Btn" class="bg-blue-700 hover:bg-[#0B2A5B] text-white font-bold py-2 px-4 rounded-sm">Send Message</button>
+          <div id="message" class="font-sans font-semibold"></div>
         </form>
       </section>
     </main>

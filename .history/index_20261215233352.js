@@ -1,0 +1,41 @@
+const menuBar = document.getElementById('menu-bar');
+const navLinks = document.getElementById('nav-links');
+
+ menuBar.addEventListener('click', ()=>{
+ navLinks.classList.toggle('hidden');
+ });
+
+ const registrationForm =document.getElementById('reg-form');
+
+ registrationForm.addEventListener('submit', async (e)=>{
+    e.preventDefault();
+    const name =document.getElementById('name').value;
+    const email =document.getElementById('email').value;
+    const password =document.getElementById('password').value;
+    const confirmPassword =document.getElementById('confirm-password').value;
+    try{ 
+    const response = await fetch('http://localhost:5500/register',{
+       method: "POST",
+    headers:{
+        "Content-Type": "application/json"
+
+    },
+    body: JSON.stringify({
+        name: name,
+        email: email,
+        password: password,
+        confirmPassword: confirmPassword
+    })
+    });
+    
+    if(!response.ok){
+        throw new Error("");
+        
+    }
+    }catch(error){
+            console.log("error.");
+            
+        }
+ });
+ 
+ 
