@@ -16,29 +16,24 @@ const navLinks = document.getElementById('nav-links');
     const message =document.getElementById('message')
     const hasSpecial =/[@#$%^&*!~`]/.test(password)
     try{
-        if(!name || !email || password){
+        if(!name || !email || !password || !confirmPassword){
             message.style.color ="red";
             message.textContent ="please enter your complete details";
             return;
-        }else if(password.length< 7 || !hasSpecial){
+        }else if(password.length < 7 || !hasSpecial){
             message.style.color ="yellow";
             message.textContent="password must be seven character and include a special character";
             return;
-        }else if(confirmPassword === password){
+        }else if(password !== confirmPassword){
         message.style.color ="red";
         message.textContent = "password not match";
         return;
         }
-        message.style.color ="green";
-        message.textContent = "you have sucessfully registered";
 
-
-
-    const response = await fetch('http://localhost:5500/register',{
+       const response = await fetch('http://localhost:5500/register',{
        method: "POST",
-    headers:{
-        "Content-Type": "application/json"
-
+       headers:{
+       "Content-Type": "application/json"
     },
     body: JSON.stringify({
         name: name,
@@ -52,8 +47,10 @@ const navLinks = document.getElementById('nav-links');
         throw new Error("loading request");
         
     }
+    message.style.color = "green";
+    message.textContent ="successfully completed your registration"
     }catch(error){
-            console.log("error.message");  
+            console.log(error.message);  
         }
  });
  
