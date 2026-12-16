@@ -21,7 +21,7 @@ const navLinks = document.getElementById('nav-links');
             message.textContent ="please enter your complete details";
             return;
         }else if(password.length < 7 ||!hasSpecial){
-            message.style.color ="yellow";
+            message.style.color ="blue";
             message.textContent="password must be seven character and include a special character";
             return;
         }else if(password !== confirmPassword){
