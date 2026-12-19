@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-#nav-links.active {
+#nav-links.hidden {
   display: flex;
   flex-direction: column;
   position: absolute;

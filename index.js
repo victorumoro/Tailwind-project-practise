@@ -9,9 +9,9 @@ const navLinks = document.getElementById('nav-links');
 
  registrationForm.addEventListener('submit', async (e)=>{
     e.preventDefault();
-    const name =document.getElementById('name').value;
-    const email =document.getElementById('email').value;
-    const password =document.getElementById('password').value;
+    const name =document.getElementById('name').value.trim();
+    const email =document.getElementById('email').value.trim();
+    const password =document.getElementById('password').value.trim();
     const confirmPassword =document.getElementById('confirm-password').value;
     const message =document.getElementById('message')
     const hasSpecial =/[@#$%^&*!~`]/.test(password)
